@@ -1,8 +1,15 @@
 # aiplus-harness
 
-A public, agent-readable playbook and ecosystem catalog for building a practical **AI coding harness** around Claude Code, OpenSpec, local knowledge bases, dictation, and desktop automation.
+A public, agent-readable **idea, pattern, and source library** for building a practical AI workflow around **Claude Desktop (Code + Cowork)**, Claude Code, OpenSpec, local knowledge bases, dictation, and desktop automation.
 
-It distills what ITLine Kft. and the `set-*` / `aiplus-*` / `pi-agent-dashboard` communities actually run in daily work — written so **both humans and Claude** can read it and synthesize a tailored setup for any team or repository.
+> **What this repository is really for:** it is **not** a heavy framework you have to install. Its core purpose is for **your own Claude agents to read it and synthesize ideas, patterns, ready-made tools, and references** tailored to your actual work.
+
+## Who this is for
+
+- **Primary audience — office builders using Claude Desktop:** founders, operations leads, analysts, and small teams who build skills, plugins, and business workflows in **Claude Desktop** (using the **Code** tab to build and **Cowork** to operate). Start with [`02-claude-code-setup/claude-desktop-guide.md`](02-claude-code-setup/claude-desktop-guide.md).
+- **Teams growing beyond Desktop (optional):** whenever you want to go further — terminal Claude Code, automated gates, local Markdown KB search, multi-session fleet management (`set-core` SET fleet), inter-agent messaging, or `pi-agent-dashboard` — the next rungs of the ladder are documented right here so your agent can pull them in on demand.
+
+It distills what ITLine Kft. and the `set-*` / `aiplus-*` / `pi-agent-dashboard` communities actually run in daily work — written so **both humans and Claude** can mine it for solutions.
 
 ## Four ways to use this repository
 
@@ -24,7 +31,7 @@ It distills what ITLine Kft. and the `set-*` / `aiplus-*` / `pi-agent-dashboard`
 |---|---|
 | [`CLAUDE.md`](CLAUDE.md) | Instructions for Claude on how to synthesize a tailored setup from this repo |
 | [`01-methodology/`](01-methodology/) | Harness principles, OpenSpec + 5-layer gates, review roles, context & handoff discipline |
-| [`02-claude-code-setup/`](02-claude-code-setup/) | Chat vs. Cowork vs. Claude Code, Team orgs, plugin/marketplace layout, secrets & safety, Windows caveats |
+| [`02-claude-code-setup/`](02-claude-code-setup/) | **Claude Desktop Builder's Guide (start here)**, Chat vs. Cowork vs. Code, Team orgs, plugins, secrets & Windows caveats |
 | [`03-ecosystem/`](03-ecosystem/) | Public `set-*` and `aiplus-*` tools, `pi-agent-dashboard` packages & skills, and Markdown KB search options |
 | [`04-dictation-and-meetings/`](04-dictation-and-meetings/) | Built-in `/voice` vs. `set-copilot` (Soniox / Whisper) vs. `AI+ Meeting Asszisztens`, consent & privacy |
 | [`05-synthesis-prompts/`](05-synthesis-prompts/README.md) | Copy-paste prompts to audit, bootstrap, reverse-spec, and add KB search to your own project |

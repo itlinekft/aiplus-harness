@@ -4,6 +4,25 @@ Clone this repository into `external/aiplus-harness/` inside your project (or up
 
 ---
 
+## Prompt 0 — Mine ideas, solutions, and sources for my workflow (Claude Desktop friendly)
+
+```text
+Read external/aiplus-harness/CLAUDE.md and scan all chapters (01 through 04).
+I mainly work in Claude Desktop (Cowork + Code tab) — tell me if and when something needs terminal tools, without assuming I want a complex fleet on day one.
+
+Here is my current situation / problem:
+<DESCRIBE YOUR WORKFLOW, TEAM, OR PAIN POINT IN 3-5 SENTENCES>
+
+Synthesize from external/aiplus-harness:
+1. The top 3–5 concrete ideas and patterns that apply directly to my case (skip everything irrelevant).
+2. Which existing public tools, plugins, or skills from the catalog are worth borrowing or adapting (with exact links and why).
+3. What I can do right now inside Claude Desktop vs. what would be a later step if we decide to scale further.
+
+Answer in my language, keep it practical, and wait for my choice before changing any files.
+```
+
+---
+
 ## Prompt 1 — Audit my setup and design a tailored harness
 
 ```text

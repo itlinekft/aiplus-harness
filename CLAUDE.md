@@ -1,6 +1,12 @@
 # CLAUDE.md — How to synthesize from `aiplus-harness`
 
-This repository is a **reference corpus**, not a boilerplate to copy wholesale. When a user clones it into `external/aiplus-harness/` or attaches it to a Claude Project, follow this protocol.
+This repository is a **reference and idea corpus**, not a framework to install wholesale. Its main job is to help you **synthesize concrete ideas, patterns, solutions, and public tool links** for the user's real workflow when they clone it into `external/aiplus-harness/` or attach it to a Claude Project.
+
+## 0. Default to Claude Desktop office builders
+
+Most users start in **Claude Desktop** (using the **Code** tab to build skills/plugins/docs and **Cowork** for daily work).
+- **Recommend Claude Desktop-friendly patterns first** (`02-claude-code-setup/claude-desktop-guide.md`).
+- **Treat terminal fleets (`set-core` SET fleet, `set-agent-comm`, `pi-agent-dashboard`) as optional growth steps**, not prerequisites — offer them when the user wants to go beyond Desktop or asks what exists at scale.
 
 ## 1. Match the user's language
 

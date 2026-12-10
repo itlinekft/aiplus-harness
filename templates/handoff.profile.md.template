@@ -1,0 +1,25 @@
+# Handoff Profile Template
+
+> Copy to `.claude/handoff.profile.md` and replace every placeholder with real, verified commands from your repository. Never guess a probe command.
+
+## What "state" means here
+
+<One paragraph describing what a successor needs to verify to trust the working tree — e.g., green unit tests, clean git status, valid OpenSpec specs, deployed revision.>
+
+## Probes
+
+| Command | What it tells you | Expected |
+|---|---|---|
+| `git status --short` | Uncommitted work in tree | Clean or listed expected files |
+| `git log -n 3 --oneline` | Current HEAD and recent commits | Expected tip commit |
+| `openspec validate --all --strict` | Spec integrity | Exit 0 |
+| `<e.g. npm run check>` | Typecheck / lint / tests | Exit 0, `0 failed` |
+
+## Never lose
+
+- `.set/` — gitignored scratch/handoff/transcript state that becomes invisible after `/clear`.
+- `<Any other local-only files or pending deliverables>`
+
+## Parallel sessions
+
+- `<Note which directories or branches are owned by other concurrent sessions, if any.>`

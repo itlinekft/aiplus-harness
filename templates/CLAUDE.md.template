@@ -1,0 +1,41 @@
+# CLAUDE.md — Project Harness Template
+
+> Copy this file to your repository root as `CLAUDE.md` and replace `<placeholders>`.
+
+## What this repository owns
+
+`<One short paragraph: what this project is, who uses it, and whether it is public or private.>`
+
+## Development workflow (OpenSpec)
+
+Every non-trivial change starts as an OpenSpec change:
+`proposal → specs → design → tasks → apply → verify → archive`
+
+- Living specs: `openspec/specs/`
+- Active changes: `openspec/changes/`
+- Reference material / corpora (read-only): `external/`
+
+## Definition of "done" (gates)
+
+One script — [`scripts/gate.sh`](scripts/gate.sh) — defines a passing change:
+1. Secret / leak scan on staged changes (skipped in CI or replaced by CI secret scan)
+2. `openspec validate --all --strict` (when `openspec/` exists)
+3. `<your test/typecheck/lint command, e.g. npm run check>`
+
+First-time clone setup:
+```bash
+git config core.hooksPath .githooks
+```
+Never bypass hooks with `--no-verify`; fix the finding.
+
+## Context & model hygiene
+
+- Keep `MEMORY.md` under 200 lines / 25 KB (1 line per topic).
+- Treat **~350–400k tokens** as the reset point: write a measured handoff under `.set/handoff/` (gitignored), then `/clear` and continue from a fresh session.
+- Use top-tier reasoning models (Opus) for planning and hard debugging; use Sonnet for routine implementation and docs.
+- Evidence discipline: every status claim ("tests pass", "zero secrets") must come from a command run in the current state. Unmeasured = write `not measured`.
+
+## Safety
+
+- Never place passwords, API keys, tokens, or personal machine paths into tracked files or task sheets.
+- Outward-facing or destructive steps (sending email, pushing to a public remote, deploying to production, deleting outside scratch/worktrees) require explicit human confirmation.

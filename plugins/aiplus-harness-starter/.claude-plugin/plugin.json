@@ -1,0 +1,9 @@
+{
+  "name": "aiplus-harness-starter",
+  "version": "0.1.0",
+  "description": "Starter skills for synthesizing a tailored AI coding harness, writing measured session handoffs, and auditing repositories for exposed secrets.",
+  "author": {
+    "name": "ITLine Kft."
+  },
+  "license": "MIT"
+}
